@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "martialonline/workflow-status",
+    "synced_tag": "v4.2",
+    "synced_commit": "326830cacf79872efe767e15031f58d1ea0508c4",
+    "archived": false
+  }
+}
